@@ -11,7 +11,7 @@
   <a href="https://github.com/Peter-Panjunjie-X/Chinese-Official-Fonts/stargazers"><img src="https://img.shields.io/github/stars/Peter-Panjunjie-X/Chinese-Official-Fonts?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=192841&amp;color=b66a05" height="24" alt="GitHub Stars"></a>
 </p>
 
-本仓库整理了三款常用公文字体，方便大家在 Word、WPS 中练习公文排版、交流排版经验，也便于排查打开文档时因缺少字体导致的换行或分页变化。
+本仓库整理了三款常用公文字体，方便大家在 Word、WPS 中练习公文排版、交流排版经验，也**便于排查打开文档时因缺少字体导致的换行或分页变化**。
 
 > [!IMPORTANT]
 > **本项目仅供个人学习、教学研讨和非商业性交流。请勿将仓库中的字体文件用于商业用途。**
@@ -34,8 +34,10 @@
 
 1. 点击上表中的文件名，在 GitHub 文件页面选择 **Download raw file**（下载原始文件），保存到本地。
 2. 关闭 Word 或 WPS，右键点击下载的字体文件，选择「安装」。如需供这台电脑上的所有账户使用，可选择「为所有用户安装」。
-3. 重新打开文档，在字体列表中查找上表中的字体名称，选中相应文字并应用字体。
+3. 或者，将下载字体文件复制到 C:\WINDOWS\Fonts 文件夹即可
+4. 重新打开文档，在字体列表中查找上表中的字体名称，选中相应文字并应用字体。
 
+**适用情况**：当你打开一些WORD文档，发现无法正常显示这几个类型的文字，原因是系统没有安装相应的字体
 **安装后排版仍有变化？** 先核对原文档指定的字体全名。例如，文档要求使用 `仿宋_GB2312` 时，请确认实际选中的是带有 `_GB2312` 后缀的字体。若字体一致，再检查纸张大小、页边距和段落行距。
 
 ## 版权与授权
