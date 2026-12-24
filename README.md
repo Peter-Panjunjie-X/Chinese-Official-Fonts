@@ -1,4 +1,15 @@
-# 常用公文字体与排版指南
+<p align="center">
+  <img src="assets/logo.png" width="144" alt="朱红色文印与青蓝色书页折角">
+</p>
+
+<h1 align="center">常用公文字体与排版指南</h1>
+
+<p align="center">
+  <a href="fonts/"><img src="assets/fonts.svg" height="24" alt="查看 3 款 TTF 字体"></a>
+  <a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F3CC9BEF482524C895FDA7A08BB4A70E"><img src="assets/standard.svg" height="24" alt="查阅国标 GB/T 9704-2012"></a>
+  <a href="#版权与授权"><img src="assets/usage.svg" height="24" alt="非商业交流，查看版权与授权"></a>
+  <a href="https://github.com/Peter-Panjunjie-X/Chinese-Official-Fonts/stargazers"><img src="https://img.shields.io/github/stars/Peter-Panjunjie-X/Chinese-Official-Fonts?style=flat&amp;logo=github&amp;label=Stars&amp;labelColor=192841&amp;color=b66a05" height="24" alt="GitHub Stars"></a>
+</p>
 
 本仓库整理了三款常用公文字体，方便大家在 Word、WPS 中练习公文排版、交流排版经验，也便于排查打开文档时因缺少字体导致的换行或分页变化。
 
